@@ -10,4 +10,4 @@ The problem is that SBOMs themselves can contain information you don't want to s
 
 ## Feedback
 
-PRs and issues are welcome if it's not removing something you would like sanitized prior to sharing externally t.
+PRs and issues are welcome if it's not removing something you would like sanitized prior to sharing externally. We could add more options or sanitize data differently if it breaks compatibility with a tool.
