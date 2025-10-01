@@ -1,17 +1,19 @@
 {
   "name": "sbom-sanitizer",
+  "description": "A simple tool to remove likely unneeded proprietary information from SBOMs",
   "version": "1.0.0",
   "main": "dist/index.js",
   "bin": {
     "sbom-sanitizer": "dist/index.js"
   },
   "scripts": {
-    "build": "tsc index.ts --outDir dist",
+    "build": "tsc index.ts --outDir dist --declaration",
     "test": "tsx index.ts -i test.json"
   },
   "files": [
     "dist"
   ],
+  "types": "dist/index.d.ts",
   "keywords": [
     "sbom",
     "privacy",
@@ -20,7 +22,6 @@
   ],
   "author": "Stephen Fluin",
   "license": "MIT",
-  "description": "",
   "dependencies": {
     "commander": "^14.0.1",
     "JSONSelect": "^0.4.0"
@@ -30,5 +31,9 @@
     "@types/node": "^24.6.1",
     "tsx": "^4.20.6",
     "typescript": "^5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stephenfluin/sbom-sanitizer.git"
   }
 }
