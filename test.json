@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "data": {
+    "components": [
+      { "id": 1, "name": "private-component", "data": "public" },
+      { "id": 2, "data": "another-public" },
+      { "id": 3, "name": "another-private", "data": "more-public" }
+    ]
+  }
+}

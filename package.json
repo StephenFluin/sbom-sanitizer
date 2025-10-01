@@ -1,12 +1,34 @@
 {
   "name": "sbom-sanitizer",
   "version": "1.0.0",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "main": "dist/index.js",
+  "bin": {
+    "sbom-sanitizer": "dist/index.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": ""
+  "scripts": {
+    "build": "tsc index.ts --outDir dist",
+    "test": "tsx index.ts -i test.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "sbom",
+    "privacy",
+    "sanitize",
+    "cyclonedx"
+  ],
+  "author": "Stephen Fluin",
+  "license": "MIT",
+  "description": "",
+  "dependencies": {
+    "commander": "^14.0.1",
+    "JSONSelect": "^0.4.0"
+  },
+  "devDependencies": {
+    "@types/jmespath": "^0.15.2",
+    "@types/node": "^24.6.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
 }
